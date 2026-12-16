@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ستايل | متجر الأزياء</title>
-<meta name="theme-color" content="#6a2c5a">
+<title>صنعتي | خدمات منزلية</title>
+<meta name="theme-color" content="#0e5159">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -12,22 +12,8 @@
 </head>
 <body>
 
-<!-- رسومات القطع: تُلوَّن بلون المنتج المختار، وتعمل بدون إنترنت -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <g id="tee"><path d="M30 16 L42 10 Q50 20 58 10 L70 16 L92 36 L82 50 L72 44 L72 108 L28 108 L28 44 L18 50 L8 36 Z"/></g>
-  <g id="shirt"><path d="M32 14 L50 26 L68 14 L92 34 L82 48 L72 42 L72 108 L28 108 L28 42 L18 48 L8 34 Z"/><path d="M32 14 L50 40 L68 14 M50 40 V108" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/></g>
-  <g id="dress"><path d="M36 10 Q50 24 64 10 L70 14 L66 44 L84 110 L16 110 L34 44 L30 14 Z"/><path d="M34 44 H66" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/></g>
-  <g id="coat"><path d="M30 12 L44 8 L50 28 L56 8 L70 12 L94 44 L86 106 L72 106 L72 60 L70 112 L30 112 L28 60 L28 106 L14 106 L6 44 Z"/><path d="M50 28 V112" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/></g>
-  <g id="pants"><path d="M28 10 H72 L78 112 H56 L50 46 L44 112 H22 Z"/><path d="M28 22 H72" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/></g>
-  <g id="bag"><path d="M22 46 H78 L86 110 H14 Z"/><path d="M36 46 V32 Q36 14 50 14 Q64 14 64 32 V46" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></g>
-  <g id="hat"><path d="M8 76 Q50 66 92 76 Q92 86 50 88 Q8 86 8 76 Z"/><path d="M28 74 Q28 36 50 36 Q72 36 72 74 Z"/><path d="M28 66 H72" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/></g>
-  <g id="shoe"><path d="M8 84 V62 Q30 66 40 48 L54 56 Q62 66 86 68 Q96 70 96 84 Z"/><path d="M8 84 H96" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/></g>
-  <g id="sweater"><path d="M32 12 L44 8 Q50 18 56 8 L68 12 L92 74 L80 80 L72 52 L72 108 L28 108 L28 52 L20 80 L8 74 Z"/><path d="M28 98 H72" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/></g>
-  <g id="blouse"><path d="M30 12 L50 34 L70 12 L90 34 L80 48 L72 42 L74 108 L26 108 L28 42 L20 48 L10 34 Z"/></g>
-</defs></svg>
-
 <header class="bar">
-  <div class="logo">ستايل</div>
+  <div class="logo">صنعتي</div>
   <div class="ctl">
     <span class="pill" id="net" hidden>بدون إنترنت</span>
     <button class="pill act" id="install" hidden>تثبيت التطبيق</button>
@@ -36,48 +22,45 @@
 </header>
 
 <main>
-  <section id="v-shop">
+  <section id="v-home">
     <div class="hero">
       <div class="t">
-        <h1>أناقة تناسب يومك</h1>
-        <p>تشكيلة جديدة بخامات مريحة وتوصيل لكل المدن.</p>
-        <button class="code" id="copyCode"></button>
+        <h1>صنايعية موثوقون إلى باب بيتك</h1>
+        <p>اختر الحرفي، حدّد الموعد، وأرسل طلبك مع صور المشكلة.</p>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 100 120" style="color:#e9b8d3"><use href="#dress"/></svg>
-        <svg viewBox="0 0 100 120" style="color:#d9c3a3"><use href="#coat"/></svg>
-        <svg viewBox="0 0 100 120" style="color:#8fb8a0"><use href="#sweater"/></svg>
-      </div>
+      <div class="hero-art" aria-hidden="true"><span>🔧</span><span>⚡</span><span>🚿</span></div>
     </div>
     <div class="chips" id="chips"></div>
     <div class="tools">
-      <input id="q" type="search" placeholder="ابحث عن منتج" aria-label="بحث">
-      <select id="sort" aria-label="الترتيب">
-        <option value="new">الأحدث</option>
-        <option value="low">السعر: الأقل</option>
-        <option value="high">السعر: الأعلى</option>
-      </select>
+      <input id="q" type="search" placeholder="ابحث باسم الحرفي أو الخدمة" aria-label="بحث">
+      <select id="city" aria-label="المدينة"></select>
     </div>
-    <label class="chk"><input type="checkbox" id="saleOnly"> التخفيضات فقط</label>
-    <div class="grid" id="grid"></div>
+    <div class="tools">
+      <select id="sort" aria-label="الترتيب">
+        <option value="rating">الأعلى تقييماً</option>
+        <option value="low">الأقل سعراً</option>
+        <option value="exp">الأكثر خبرة</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="verOnly"> الموثّقون فقط</label>
+    </div>
+    <div class="list" id="list"></div>
   </section>
 
-  <section id="v-wish" hidden>
+  <section id="v-fav" hidden>
     <h2 class="sec">المفضلة</h2>
-    <div class="grid" id="wishGrid"></div>
+    <div class="list" id="favList"></div>
   </section>
 
-  <section id="v-orders" hidden>
+  <section id="v-reqs" hidden>
     <h2 class="sec">طلباتي</h2>
-    <div id="orders"></div>
+    <div id="reqs"></div>
   </section>
 </main>
 
 <nav class="tabs" aria-label="التنقل">
-  <button data-view="shop" aria-current="true"><i>🏠</i>المتجر</button>
-  <button data-view="wish" aria-current="false"><i>♡</i>المفضلة<span class="n" id="wn" hidden>0</span></button>
-  <button data-cart><i>🛍️</i>السلة<span class="n" id="cn" hidden>0</span></button>
-  <button data-view="orders" aria-current="false"><i>📦</i>طلباتي</button>
+  <button data-view="home" aria-current="true"><i>🏠</i>الرئيسية</button>
+  <button data-view="fav" aria-current="false"><i>♡</i>المفضلة<span class="n" id="fn" hidden>0</span></button>
+  <button data-view="reqs" aria-current="false"><i>📋</i>طلباتي<span class="n" id="rn" hidden>0</span></button>
 </nav>
 
 <dialog id="sheet">

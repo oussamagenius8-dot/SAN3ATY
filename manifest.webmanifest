@@ -1,16 +1,16 @@
 {
   "id": "./",
-  "name": "ستايل | متجر الأزياء",
-  "short_name": "ستايل",
+  "name": "صنعتي | خدمات منزلية",
+  "short_name": "صنعتي",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f7f4f6",
-  "theme_color": "#6a2c5a",
-  "categories": ["shopping"],
+  "background_color": "#f3f7f7",
+  "theme_color": "#0e5159",
+  "categories": ["lifestyle", "utilities"],
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
